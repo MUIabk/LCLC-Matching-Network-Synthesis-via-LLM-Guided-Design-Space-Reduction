@@ -1,0 +1,11 @@
+scikit-rf==1.8.0
+numpy==2.3.2
+matplotlib==3.10.5
+scikit-optimize==0.10.2
+openai==1.102.0
+h5py==3.14.0
+pydantic==2.11.7
+ipython==9.4.0
+langchain==0.3.27
+langchain_core==0.3.75
+langchain_google_genai==2.1.10
